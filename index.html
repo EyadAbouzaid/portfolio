@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eyad Abouzaid</title>
+<meta name="description" content="Eyad Abouzaid — cloud and DevOps. AWS with Terraform, Kubernetes, CI.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --ink: #14161a;
+    --muted: #6a7280;
+    --rule: #e6e8eb;
+    --link: #14161a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1114;
+      --ink: #e8eaed;
+      --muted: #949aa4;
+      --rule: #24272c;
+      --link: #e8eaed;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-feature-settings: "kern" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 620px;
+    margin: 0 auto;
+    padding: 84px 28px 72px;
+  }
+  h1 {
+    font-size: 1.65rem;
+    line-height: 1.25;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    margin: 0 0 6px;
+  }
+  .role {
+    color: var(--muted);
+    margin: 0 0 40px;
+  }
+  p { margin: 0 0 18px; }
+  .intro { margin-bottom: 44px; }
+  section { border-top: 1px solid var(--rule); padding-top: 26px; margin-top: 34px; }
+  h2 {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 20px;
+  }
+  h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0 0 4px;
+    letter-spacing: -0.005em;
+  }
+  .item { margin-bottom: 26px; }
+  .item:last-child { margin-bottom: 0; }
+  .item p { margin: 0 0 8px; }
+  .meta {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  dl { margin: 0; }
+  .row { display: flex; gap: 14px; padding: 5px 0; }
+  .row dt { color: var(--muted); flex: 0 0 118px; margin: 0; }
+  .row dd { margin: 0; }
+  a {
+    color: var(--link);
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 1px;
+  }
+  a:hover { border-bottom-color: var(--muted); }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.9em;
+  }
+  .links { list-style: none; margin: 0; padding: 0; }
+  .links li { padding: 4px 0; }
+  .links span { color: var(--muted); display: inline-block; min-width: 92px; }
+  footer {
+    border-top: 1px solid var(--rule);
+    margin-top: 40px;
+    padding-top: 22px;
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  @media (max-width: 480px) {
+    main { padding: 56px 22px 56px; }
+    h1 { font-size: 1.45rem; }
+    .row { display: block; padding: 4px 0; }
+    .row dt { flex: none; }
+    .links span { min-width: 0; display: block; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Eyad Abouzaid</h1>
+  <p class="role">Telecommunication engineering student at HTI, Cairo · Cloud &amp; DevOps</p>
+
+  <div class="intro">
+    <p>I work on the infrastructure side of software: AWS provisioned with Terraform, containerized services on Kubernetes, and the pipelines that build and check them.</p>
+    <p>I hold the AWS Certified Cloud Practitioner and I'm studying for the Solutions Architect Associate.</p>
+  </div>
+
+  <section>
+    <h2>Work</h2>
+
+    <div class="item">
+      <h3>k8s-ec2-deploy-lab</h3>
+      <p>A small Python service deployed two ways: to a local kind cluster, and to an EC2 instance that Terraform provisions entirely through <code>user_data</code>, with no provisioners. CI validates both halves offline, so the repo can be checked without a cloud account or a running cluster.</p>
+      <p class="meta">Terraform · AWS EC2 · Kubernetes · Docker · GitHub Actions — <a href="https://github.com/EyadAbouzaid/k8s-ec2-deploy-lab">repository</a></p>
+    </div>
+
+    <div class="item">
+      <h3>PayOps — team final project, DEPI</h3>
+      <p>A payments platform built by a team of five. My lane was cloud and IaC: the VPC, the EKS cluster, the ECR registries, the IAM roles and the Terraform that provisions them, plus the encrypted gp3 default StorageClass the four application PVCs need. Nodes run in public subnets with no NAT gateway, which keeps the monthly cost down and leaves public node IPs as the trade-off.</p>
+      <p class="meta">Terraform · Amazon EKS · ECR · IAM and IRSA · Kubernetes — <a href="https://github.com/EyadAbouzaid/PayOps---Q1">repository</a> · <a href="https://github.com/EyadAbouzaid/PayOps---Q1/blob/main/terraform/docs/cloud-iac-notes.pdf">build notes</a></p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tools I work with</h2>
+    <dl>
+      <div class="row"><dt>Infrastructure</dt><dd>Terraform, AWS (VPC, EKS, ECR, IAM, IRSA), Linux</dd></div>
+      <div class="row"><dt>Containers</dt><dd>Docker, Kubernetes — Deployments, Services, probes, PVCs</dd></div>
+      <div class="row"><dt>Delivery</dt><dd>GitHub Actions, Jenkins</dd></div>
+      <div class="row"><dt>Also</dt><dd>Ansible, Bash, Python</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Certification</h2>
+    <p>AWS Certified Cloud Practitioner. Currently studying for AWS Certified Solutions Architect — Associate.</p>
+  </section>
+
+  <section>
+    <h2>Elsewhere</h2>
+    <ul class="links">
+      <li><span>GitHub</span><a href="https://github.com/EyadAbouzaid">github.com/EyadAbouzaid</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/eyad-abouzaid/">in/eyad-abouzaid</a></li>
+      <li><span>Email</span><a href="mailto:eyadabouzaid.tq@gmail.com">eyadabouzaid.tq@gmail.com</a></li>
+    </ul>
+  </section>
+
+  <footer>Open to a DevOps or cloud internship.</footer>
+
+</main>
+</body>
+</html>
